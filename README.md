@@ -2,7 +2,7 @@
 -- ~/whoami
 
 local konan = {
-  role = "software / ai engineer",
+  role = "fullstack / ai engineer",
   company = "overdrive",
   location = "NG / CA",
   languages = { "typescript", "rust", "python", "go" },
