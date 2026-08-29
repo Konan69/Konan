@@ -4,7 +4,7 @@
 local konan = {
   role = "fullstack / ai engineer",
   location = "NG / CA",
-  languages = { "typescript", "rust", "python", "go" },
+  languages = { "typescript", "rust"},
   editor = "zed",
   site = "https://konan.sh",
 }
